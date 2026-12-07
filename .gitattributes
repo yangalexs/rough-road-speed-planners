@@ -1,0 +1,5 @@
+*.py -text
+*.json -text
+*.txt -text
+*.md text eol=lf
+SHA256SUMS text eol=lf
