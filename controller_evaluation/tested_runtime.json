@@ -1,0 +1,10 @@
+{
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.5.1+cu121"
+  },
+  "inference": "CPU,1thread,float64 continuous observations; originalfloat32 actor weights/buffers loaded then promoted tofloat64",
+  "portability_scope": "Relative-path relocation is tested locally; cross-OS, different BLAS, hardware or Torch builds are not guaranteed numerically identical."
+}
