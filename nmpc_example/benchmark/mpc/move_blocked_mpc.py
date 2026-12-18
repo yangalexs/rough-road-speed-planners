@@ -1,4 +1,4 @@
-"""Revised time-domain, move-blocked NMPC for the shared symmetric benchmark.
+"""Time-domain, move-blocked NMPC for the shared symmetric benchmark.
 
 Only the shared 2001 height-preview samples and current physical state enter the
 predictor. The physical road object is never queried by this controller.
